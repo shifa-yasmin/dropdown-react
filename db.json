@@ -1,0 +1,193 @@
+{
+   "products": [
+    {
+      "id": "1",
+      "name": "DragonFruit Dessert",
+      "price": 34.99,
+      "category": "Desserts",
+      "ingredients": [
+        "Dragon Fruit",
+        "Sponge Cake",
+        "Mousse",
+        "Cream"
+      ],
+      "image": "/dragonp.jpeg"
+    },
+    {
+      "id": "2",
+      "name": "Blueberry Dessert",
+      "price": 32.99,
+      "category": "Desserts",
+      "ingredients": [
+        "Lychee",
+        "Cream",
+        "Milk",
+        "Sugar"
+      ],
+      "image": "/blueberryp.jpeg"
+    },
+    {
+      "id": "3",
+      "name": "Strawberry Bliss",
+      "price": 31.99,
+      "category": "Desserts",
+      "ingredients": [
+        "Strawberry",
+        "Cream",
+        "Cake",
+        "Sugar"
+      ],
+      "image": "/strawberryp.jpeg"
+    },
+    {
+      "id": "4",
+      "name": "Mango Mousse Jar",
+      "price": 33.99,
+      "category": "Desserts",
+      "ingredients": [
+        "Mango",
+        "Cream",
+        "Milk",
+        "Vanilla"
+      ],
+      "image": "/mangop.jpeg"
+    },
+    {
+      "id": "5",
+      "name": "Cherries Dessert",
+      "price": 35.99,
+      "category": "Desserts",
+      "ingredients": [
+        "Cherry",
+        "Cream Cheese",
+        "Biscuit",
+        "Butter"
+      ],
+      "image": "/cherreep.jpeg"
+    },
+    {
+      "id": "6",
+      "name": "MilkChocolate Dessert",
+      "price": 36.99,
+      "category": "Desserts",
+      "ingredients": [
+        "Milk Chocolate",
+        "Cream Cheese",
+        "Biscuit",
+        "Butter"
+      ],
+      "image": "/milkchocolatep.jpeg"
+    },
+    {
+      "id": "7",
+      "name": "Guava Juice",
+      "price": 18.99,
+      "category": "Drinks",
+      "ingredients": [
+        "Guava",
+        "Water",
+        "Sugar"
+      ],
+      "image": "/guavad.png"
+    },
+    {
+      "id": "8",
+      "name": "Orange Fresh",
+      "price": 17.99,
+      "category": "Drinks",
+      "ingredients": [
+        "Orange",
+        "Water",
+        "Sugar"
+      ],
+      "image": "/oranged.png"
+    },
+    {
+      "id": "9",
+      "name": "Strawberry Shake",
+      "price": 19.99,
+      "category": "Drinks",
+      "ingredients": [
+        "Strawberry",
+        "Milk",
+        "Sugar"
+      ],
+      "image": "/strawberryd.png"
+    },
+    {
+      "id": "10",
+      "name": "Passion Fruit Splash",
+      "price": 11.99,
+      "category": "Drinks",
+      "ingredients": [
+        "Passion Fruit",
+        "Ice",
+        "Sugar Syrup"
+      ],
+      "image": "/passionfrdd.jpeg"
+    },
+    {
+      "id": "11",
+      "name": "Lychee Cooler",
+      "price": 18.99,
+      "category": "Drinks",
+      "ingredients": [
+        "Lychee",
+        "Ice",
+        "Sugar Syrup"
+      ],
+      "image": "/lycheed.png"
+    },
+    {
+      "id": "12",
+      "name": "Mango Smoothie",
+      "price": 10.99,
+      "category": "Drinks",
+      "ingredients": [
+        "Mango",
+        "Milk",
+        "Honey"
+      ],
+      "image": "/mangod.jpeg"
+    },
+    {
+      "id": "13",
+      "name": "Mango Pudding",
+      "price": 11.99,
+      "category": "Pudding",
+      "ingredients": [
+        "Mango",
+        "Milk",
+        "Cream",
+        "Sugar"
+      ],
+      "image": "/mangopp.jpeg"
+    },
+    {
+      "id": "14",
+      "name": "Dragon Fruit Pudding",
+      "price": 15.99,
+      "category": "Pudding",
+      "ingredients": [
+        "Dragon Fruit",
+        "Milk",
+        "Cream",
+        "Sugar"
+      ],
+      "image": "/dragonpp.jpeg"
+    },
+    {
+      "id": "15",
+      "name": "Strawberry Pudding",
+      "price": 17.99,
+      "category": "Pudding",
+      "ingredients": [
+        "Strawberry",
+        "Milk",
+        "Cream",
+        "Sugar"
+      ],
+      "image": "/strawberrypp.jpeg"
+    }
+  ]
+}
